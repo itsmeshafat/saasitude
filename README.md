@@ -20,6 +20,10 @@
 </p>
 
 <p align="center">
+  <a href="https://www.producthunt.com/products/saasitude?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-saasitude" target="_blank" rel="noopener noreferrer"><img alt="SaaSitude - Laravel SaaS boilerplate with billing, teams and admin done | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331065&amp;theme=light&amp;t=1795740254079"></a>
+</p>
+
+<p align="center">
   <a href="#-quick-start-60-seconds">Quick start</a> ·
   <a href="#-screenshots">Screenshots</a> ·
   <a href="#-features">Features</a> ·
