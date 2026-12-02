@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 40">
+    <defs>
+        <style>.lime{fill:#4d7c0f}.white{fill:#ffffff}.black{fill:#0a1616}</style>
+    </defs>
+    <!-- Icon Mark: Lightning Bolt -->
+    <g transform="translate(0, 2)">
+        <rect class="white" width="36" height="36" rx="8" stroke="#4d7c0f" stroke-width="2"/>
+        <path class="lime" d="M22 6L12 22h7l-3 12 11-16h-7z"/>
+    </g>
+    <!-- Wordmark -->
+    <text x="46" y="28" font-family="'Aeonik','Segoe UI',system-ui,sans-serif" font-weight="700" font-size="24" letter-spacing="-0.5" class="black">SaaSitude</text>
+</svg>

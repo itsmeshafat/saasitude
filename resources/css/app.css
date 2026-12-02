@@ -128,17 +128,17 @@
     .dark {
         --primary: #c6fb4b;
         --primary-foreground: #0a1616;
-        --background: rgba(0, 0, 0, 0.72);
-        --foreground: #ffffff;
-        --card: rgba(8, 38, 21, 0.55);
+        --background: rgba(0, 0, 0, 0.72); /* surface.base as frost — html provides solid #000 beneath */
+        --foreground: #ffffff; /* text.tertiary */
+        --card: rgba(8, 38, 21, 0.55); /* surface.muted (frosted) */
         --card-foreground: #ffffff;
         --popover: rgba(8, 38, 21, 0.92);
         --popover-foreground: #ffffff;
-        --muted: rgba(8, 38, 21, 0.5);
-        --muted-foreground: #9ba5a1;
-        --accent: rgba(198, 251, 75, 0.1);
-        --accent-foreground: #ffffff;
-        --secondary: rgba(8, 38, 21, 0.6);
+        --muted: rgba(15, 30, 18, 0.8);
+        --muted-foreground: #9ba5a1; /* text.inverse (≈7:1 on black) */
+        --accent: rgba(198, 251, 75, 0.12);
+        --accent-foreground: #0a1616;
+        --secondary: rgba(8, 38, 21, 0.7);
         --secondary-foreground: #ffffff;
         --border: rgba(229, 231, 235, 0.15);
         --input: rgba(229, 231, 235, 0.18);
@@ -169,4 +169,20 @@
         --card-shadow: 0 0 0 1px rgba(8, 38, 21, 0.9), var(--glass-highlight);
         --card-shadow-hover: 0 0 0 1px rgba(229, 231, 235, 0.25), var(--glass-highlight);
     }
+}
+
+/* ============================================================
+   PUBLIC SITE BRAND LOGO — light/dark mode toggle
+   Mirrors tyro-login's .logo-light / .logo-dark pattern.
+============================================================ */
+.pub-logo .logo-dark {
+    display: none;
+}
+
+html.dark .pub-logo .logo-light {
+    display: none;
+}
+
+html.dark .pub-logo .logo-dark {
+    display: inline-flex;
 }
